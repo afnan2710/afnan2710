@@ -8,8 +8,9 @@
 
 ## 🚀 About Me
 
-- 🏆 Bachelor CGPA: 3.68 / 4.00 (Merit Scholarship Holder)
+- 🏆 Bachelor CGPA: 3.72 / 4.00 (Merit Scholarship Holder)
 - 🥇 Champion – UIU CSE Project Show (FYDP-I, Summer'25)
+- 🥇 Champion – UIU CSE Project Show (FYDP-III, Spring'26)
 - 💼 Former Intern – Project Management & Data Visualization (Excelerate, Dubai – Remote)
 - 💼 Former Intern – Operations Management (YSSE – Remote)
 - 🎯 Interested in AI, Data Science, Cloud Computing, DevOps & Security
